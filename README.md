@@ -58,6 +58,6 @@ The hyperbolic model was trained for far fewer epochs because its custom arithme
  
 - `RBM_v2.ipynb` – data extraction, both models, evaluation, and visualizations
 - [`Hyperbolic_Restricted_Boltzmann_Machine.pdf`](Hyperbolic_Restricted_Boltzmann_Machine.pdf) – [written report]
-- [`Hyperbolic RBMs .pdf`](Hyperbolic%20RBMs%20.pdf) – [slides]
+- [`Hyperbolic_RBM_Slides.pdf`](Hyperbolic_RBM_Slides.pdf) – [slides]
  
 **Tools:** Python, NumPy, scikit-learn, NLTK, Matplotlib, NetworkX, Graphviz
